@@ -1,0 +1,13 @@
+services:
+  nova:
+    build: .
+    container_name: nova
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      - TZ=Europe/Berlin
+    ports:
+      # nur lokal erreichbar; ein Reverse-Proxy oder Tunnel leitet von außen hierher weiter
+      - "127.0.0.1:${NOVA_PORT:-8000}:${NOVA_PORT:-8000}"
+    volumes:
+      - ./data:/data

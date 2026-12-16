@@ -1,0 +1,26 @@
+#Liste an Sachen die nicht in das Git Repository aufgenommen werden sollen
+.env
+venv/
+__pycache__/
+*.pyc
+# Laufzeitdaten: oauth_store.json enthält Client-Secrets und Refresh-Tokens
+data/*
+!data/.gitkeep
+data/oauth_store.json
+**/oauth_store.json
+.vscode/
+*.log
+.DS_Store
+.pytest_cache/
+.coverage
+*.egg-info/
+dist/
+build/
+*.sqlite3
+*.sqlite
+*.db
+*.ics
+*.vcf
+.venv/
+.idea/
+graphify-out/
